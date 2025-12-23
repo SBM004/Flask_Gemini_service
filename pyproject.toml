@@ -1,0 +1,12 @@
+[tool:pytest]
+addopts = -ra --cov=src --cov-report=term-missing
+
+[tool:flake8]
+max-line-length = 88
+exclude = .git,__pycache__,docs,old,build,dist
+
+[tool:black]
+line-length = 88
+
+[tool:isort]
+profile = black
